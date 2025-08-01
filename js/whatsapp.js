@@ -1,6 +1,6 @@
 $(function() {
     $('#WAButton').floatingWhatsApp({
-        phone: '98861 78431',
+        phone: '9198861 78431',
         headerTitle: 'Chat with us on WhatsApp!',
         popupMessage: 'Hello, how can we help you?',
         showPopup: true,

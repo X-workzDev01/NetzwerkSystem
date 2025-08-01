@@ -112,6 +112,87 @@
 }
 
 
+/*.photo {
+    max-width: 100%;
+}*/
+
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    max-width: 30%;
+    margin: auto;
+    text-align: left;
+    font-family: arial;
+}
+
+
+/*
+.row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-flow: wrap;
+}
+
+
+
+
+.des {
+    column-width: 700px;
+}*/
+
+table,
+td {
+    border: honeydew solid 2px;
+    width: 70%;
+    align-content: center;
+    table-layout: auto;
+}
+
+.card-title,
+.list-group-item {
+    color: #000;
+    font-size: 20px;
+}
+
+.button_i {
+    border: none;
+    outline: 0;
+    padding: 12px;
+    color: white;
+    background-color: #000;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+}
+
+.card button:hover {
+    opacity: 0.7;
+}
+
+table,
+td,
+th {
+    border: 2px solid black;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td {
+    height: 21px;
+    width: 100%;
+    vertical-align: left;
+}
+
+.text-size {
+    text-align: left;
+    font-size: 20px;
+}
+
+
 /*--------------tabs-------------------*/
 
 .tab {
