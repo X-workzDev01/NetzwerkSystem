@@ -16102,10 +16102,7 @@ $(document).ready(function() {
 				}), t > a.min ? e(n).fadeIn(a.inDelay) : e(n).fadeOut(a.Outdelay)
 			})
 		}
-	}(jQuery),
-	$().UItoTop({
-		easingType: "easeOutQuart"
-	});
+	}(jQuery);
 
 
 $(document).ready(function() {

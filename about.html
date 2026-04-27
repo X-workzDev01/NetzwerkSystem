@@ -1,148 +1,151 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" type="text/css" href="stly.css">
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css " rel="stylesheet ">
-    <title>About Us</title>
-    <link rel="preconnect " href="https://fonts.googleapis.com ">
-    <link rel="preconnect " href="https://fonts.gstatic.com " crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora&family=Rubik&display=swap " rel="stylesheet ">
+    <meta name="description" content="Learn about Netzwerk: our mission, vision, and values in IT solutions.">
+    <title>About Us | Netzwerk</title>
+
+    <link rel="preload" href="styles.css" as="style" onload="this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="styles.css"></noscript>
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" as="style" onload="this.rel='stylesheet'">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Rubik:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
 </head>
-
 <body>
-    <nav class="navbar navbar-expand-sm bg-light navbar-light fixed-top">
-        <div class="container ">
-            <a class="navbar-brand " href="# ">Netzwerk</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg bg-light navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img class="logo-img" src="./img/Netzwerk_Logo-removebg-preview.png" alt="Netzwerk Logo" width="120" height="40" loading="lazy">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle menu">
                 <span class="navbar-toggler-icon"></span>
-              </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav m-auto my-2 my-lg-0 ">
-                    <li class="nav-item ">
-                        <a class="nav-link active " href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item ">
-                        <a class="nav-link " href="product.html">Product</a>
-                    </li>
-                    <li class="nav-item ">
-                        <a class="nav-link " href="about.html">About Us
-                </a>
-
-                        <li class="nav-item ">
-                            <a class="nav-link " href="contact.html">Contact US</a>
-                        </li>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
-
             </div>
         </div>
     </nav>
-    <!------About ----->
-    <section class="about ">
-        <div class="container py-5 ">
-            <div class="row py-5 ">
-                <div class="col-lg-8 m-auto text-center ">
-                    <h2 class="title "> Our Mission</h2>
+
+    <!-- About Section -->
+    <section class="py-5" style="margin-top: 60px;">
+        <div class="container">
+            <!-- About Intro -->
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="title">About Us</h1>
+                    <p class="text-muted lh-lg">
+                        At Netzwerk, we specialize in delivering high-quality IT products and services to businesses of all sizes. 
+                        As a trusted IT trading company, we partner with leading global brands to provide reliable hardware, software, 
+                        and customized IT solutions at competitive prices. Our goal is to help customers enhance their IT infrastructure 
+                        with the latest technology, ensuring efficiency, security, and scalability.
+                    </p>
                 </div>
             </div>
 
-            <div class="row py-5 ">
-                <div class="col-lg-4 show ">
-
-
-                    <p>"To provide high quilty products that combine performance with value pricing while establishing a successful relationship with our customer and suppliers."
+            <!-- Approach -->
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="h3">Our Approach: Identify • Integrate • Support</h2>
+                    <p class="text-muted lh-lg">
+                        We focus on identifying your IT challenges, integrating the right solutions, and supporting you at every step 
+                        to ensure seamless business operations.
                     </p>
                 </div>
-                <div class="col-lg-4 show ">
+            </div>
 
-                    <p>
-                        <ul>
-                            <li>High quilty services and products that excels customer exceptions</li>
-                            <li>Value for money</li>
-                            <li>courteous and pleasant service consistent with professionalism and personalization</li>
-                        </ul>
-                    </p>
+            <!-- Mission, Vision, Values -->
+            <div class="row g-4 text-center">
+                <!-- Mission -->
+                <div class="col-md-4">
+                    <div class="p-4 bg-light rounded-3 h-100">
+                        <svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary mb-3 mx-auto">
+                            <circle cx="12" cy="12" r="8"></circle>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M21 3l-6 6"></path>
+                        </svg>
+                        <h4 class="fw-bold">Mission</h4>
+                        <p class="text-muted small">
+                            To foster delightful and enduring relationships with our partners by consistently delivering 
+                            exceptional, value-for-money IT solutions and support.
+                        </p>
+                    </div>
                 </div>
-                <div class="col-lg-4 show ">
 
-                    <p>
-                        <ul>
-                            <li>Honest and effective consultation and advice</li>
-                            <li>A fast delivery of services and products</li>
-                            <li>Continous improvement in the service offered</li>
-                        </ul>
-                    </p>
+                <!-- Vision -->
+                <div class="col-md-4">
+                    <div class="p-4 bg-light rounded-3 h-100">
+                        <svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary mb-3 mx-auto">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                        <h4 class="fw-bold">Vision</h4>
+                        <p class="text-muted small">
+                            To be a global leader in IT sales and services, delivering innovative, scalable solutions 
+                            and setting industry standards for excellence and sustainability.
+                        </p>
+                    </div>
                 </div>
-                <div id="WAButton"></div>
 
+                <!-- Values -->
+                <div class="col-md-4">
+                    <div class="p-4 bg-light rounded-3 h-100">
+                        <svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary mb-3 mx-auto">
+                            <path d="M3 7l9 9 9-9-4-5H7L3 7z"></path>
+                            <path d="M12 16V8"></path>
+                        </svg>
+                        <h4 class="fw-bold">Values</h4>
+                        <p class="text-muted small">
+                            Integrity, customer focus, and continuous improvement guide how we build solutions 
+                            and long-term partnerships.
+                        </p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
-    <!-- Messenger Chat plugin Code -->
-    <div id="fb-root"></div>
 
-    <!-- Your Chat plugin code -->
-    <div id="fb-customer-chat" class="fb-customerchat">
-    </div>
-
-    <script>
-        var chatbox = document.getElementById('fb-customer-chat');
-        chatbox.setAttribute("page_id", "171807361623484");
-        chatbox.setAttribute("attribution", "biz_inbox");
-
-        window.fbAsyncInit = function() {
-            FB.init({
-                xfbml: true,
-                version: 'v11.0'
-            });
-        };
-
-        (function(d, s, id) {
-            var js, fjs = d.getElementsByTagName(s)[0];
-            if (d.getElementById(id)) return;
-            js = d.createElement(s);
-            js.id = id;
-            js.src = 'https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js';
-            fjs.parentNode.insertBefore(js, fjs);
-        }(document, 'script', 'facebook-jssdk'));
-    </script>
-    <!-------foooter--------->
-    <section class="footer py-1  ">
-        <div class="container py-5 ">
-
-            <div class="row ">
-                <div class="col-lg-3 m-auto ">
-                    <img src="img/logo.png ">
+    <!-- Footer -->
+    <footer class="footer mt-5">
+        <div class="container py-5">
+            <div class="row mb-4">
+                <div class="col-md-4 text-center">
+                    <img src="img/Netzwerk_Logo-removebg-preview.png" alt="Netzwerk Logo" class="img-logo-contatct mb-3" width="180" height="60" loading="lazy">
                 </div>
-                <div class="col-lg-3 m-auto text-center ">
-                    <h3> Services</h3>
-                    <p>Resale Computers&#160;&#160;&#160;Tablets&#160;&#160;&#160;Mobiles </p>
+                <div class="col-md-4 text-center">
+                    <h6>Services</h6>
+                    <p class="small">Resale Computers • Tablets • Mobiles</p>
                 </div>
-                <div class="col-lg-3 m-auto text-center ">
-                    <h3>Follow Us </h3>
-                    <span><i class="fa fa-facebook-official " style="font-size:36px "></i></span>
+                <div class="col-md-4 text-center">
+                    <h6>Follow Us</h6>
+                    <a href="#" class="text-dark"><i class="fa fa-facebook-official fa-lg"></i></a>
                 </div>
             </div>
-
-
             <hr>
-            <p class="copyright m-auto text-center ">Copyright <i class="fa fa-copyright ">2021</i>All Rights Reserved</p>
+            <p class="copyright text-center small">© 2026 Netzwerk. All Rights Reserved</p>
         </div>
-    </section>
+    </footer>
 
+    <div id="WAButton"></div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js " integrity="sha384-U1DAWAznBHeqEIlVSCgzq+c9gqGAJn5c/t99JyeKa9xxaYpSvHU5awsuZVVFIhvj " crossorigin="anonymous "></script>
-    <script type="text/javascript" src="js/mainJS.js"></script>
+    <!-- Facebook Chat -->
+    <div id="fb-root"></div>
+    <div id="fb-customer-chat" class="fb-customerchat"></div>
+
+    <!-- Scripts -->
+    <script async src="https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/mainJS.js"></script>
     <link rel="stylesheet" href="https://rawcdn.githack.com/rafaelbotazini/floating-whatsapp/3d18b26d5c7d430a1ab0b664f8ca6b69014aed68/floating-wpp.min.css">
-    <script type="text/javascript" src="https://rawcdn.githack.com/rafaelbotazini/floating-whatsapp/3d18b26d5c7d430a1ab0b664f8ca6b69014aed68/floating-wpp.min.js"></script>
-    <script type="text/javascript" src="js/whatsapp.js"></script>
-
-
+    <script defer src="https://rawcdn.githack.com/rafaelbotazini/floating-whatsapp/3d18b26d5c7d430a1ab0b664f8ca6b69014aed68/floating-wpp.min.js"></script>
+    <script defer src="js/whatsapp.js"></script>
 </body>
-
 </html>
